@@ -13,6 +13,13 @@ Tail Blade Mounting (SOLIDWORKS)
 
 ![Tail Blade Mounting Technical Drawing](Tail_Blade_Mounting_Drawing.png)
 
+### Wingbox Structural Assembly (SOLIDWORKS)
+* **Context:** CAD / Technical Drawing for Aerospace Engineers — Technical University of Munich (TUM)
+* **Tools:** SOLIDWORKS (Multi-Part Assembly Modeling, Fasteners & Hole Patterns)
+* **Overview:** Multi-component wingbox assembly modeling an airfoil structural box. Includes top and bottom skins/shells, front and rear spars (left/right), root rib, mounting L-brackets, and standardized DIN 660 steel rivets (4×16, 4×18, 4×20 mm) fastened via Ø4.2 mm linear hole patterns.
+
+![Wingbox Structural Assembly](wingbox_assembly.PNG)
+![Wingbox Root Rib Detail](wingbox_assembly_2.PNG)
 
 Modular Quadcopter Airframe (CAD & 3D Printing)
 
