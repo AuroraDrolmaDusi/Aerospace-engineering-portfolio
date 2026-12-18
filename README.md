@@ -6,8 +6,8 @@ Welcome to my engineering project repository. Here I document my CAD design, rap
 Completed CAD projects:
 
 Tail Blade Mounting (SOLIDWORKS)
-Context: CAD / Technical Drawing for Aerospace Engineers — Technical University of Munich (TUM)
-Tools: SOLIDWORKS (3D Part Modeling & 2D Technical Drawing)
+* **Context:** CAD / Technical Drawing for Aerospace Engineers — Technical University of Munich (TUM)
+* **Tools:** SOLIDWORKS (3D Part Modeling & 2D Technical Drawing)
 * **Overview:** Full 3D modeling and 1:1 production-ready engineering drawing of a flanged tail blade mounting component. Includes a 6-hole mounting flange (6 × Ø5.55 mm at 60°), full section view (A-A), magnified detail views for fillets and chamfers (B, C, D at 5:1), and an isometric view.
 * **Files:** [View Technical Drawing (PDF)](Tail_Blade_Mounting_Drawing.pdf)
 
@@ -16,18 +16,13 @@ Tools: SOLIDWORKS (3D Part Modeling & 2D Technical Drawing)
 
 Modular Quadcopter Airframe (CAD & 3D Printing)
 
-Status: In Progress (Design Phase — Physical prototype scheduled for Spring 2027)
-
-Tools: SOLIDWORKS, 3D Printing (FDM), Laser Cutting 
-
-Overview: Design and structural modeling of a modular quadcopter frame optimized for rapid assembly, component swap, and additive manufacturing.
-
+* **Status:** In Progress (Design Phase — Physical prototype scheduled for Spring 2027)
+* **Tools:** SOLIDWORKS, 3D Printing (FDM), Laser Cutting 
+* **Overview:** Design and structural modeling of a modular quadcopter frame optimized for rapid assembly, component swap, and additive manufacturing.
 
 
 Live Flight Data Tracker & Parser
 
-Status: In Progress (Scheduled for Spring 2027)
-
-Tools: C / C++, OpenSky Network / Flightradar24 API
-
-Overview: Command-line application built to fetch, parse, and analyze real-time aircraft telemetry and flight trajectory data.
+* **Status:**  In Progress (Scheduled for Spring 2027)
+* **Tools:** C / C++, OpenSky Network / Flightradar24 API
+* **Overview:** Command-line application built to fetch, parse, and analyze real-time aircraft telemetry and flight trajectory data.
